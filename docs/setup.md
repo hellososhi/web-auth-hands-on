@@ -5,7 +5,8 @@
 ## 配布時に用意されているもの
 
 - メモ一覧・作成・編集の画面。
-- ログイン画面の見た目と入力欄。APIの呼び出しは第3章で実装する。
+- 登録画面・ログイン画面の見た目と入力欄。APIの呼び出しは第2章・第3章で実装する。
+- ユーザー名とログアウトボタンを表示するコンポーネント（`UserMenu`）。第4章で画面に配置し、APIの呼び出しを第4章・第6章で実装する。
 - メモのCRUDを行うHono API。
 - ブラウザからHono RPCでAPIを呼び出す接続。
 - PrismaとSQLiteの接続。
@@ -53,8 +54,11 @@ Hono RPCは、APIの入力・出力の型をクライアントで利用するた
 | パス | 役割 |
 | --- | --- |
 | `src/app/` | 画面とフォーム |
+| `src/app/register/page.tsx` | 登録画面 |
+| `src/components/register-form.tsx` | 登録フォーム。第2章でAPIの呼び出しを追加する |
 | `src/app/login/page.tsx` | ログイン画面 |
 | `src/components/login-form.tsx` | ログインフォーム。第3章でAPIの呼び出しを追加する |
+| `src/components/user-menu.tsx` | ユーザー名の表示とログアウトボタン。第4章・第6章で処理を追加する |
 | `src/app/api/[[...route]]/route.ts` | Next.jsからHonoへの入り口 |
 | `src/lib/api-client.ts` | ブラウザ用のHono RPCクライアント |
 | `src/server/app.ts` | HonoのAPIをまとめる場所 |

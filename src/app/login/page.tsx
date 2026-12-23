@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { LoginForm } from "@/components/login-form";
 
 export const metadata: Metadata = {
@@ -15,6 +16,10 @@ export default function LoginPage() {
       </header>
 
       <LoginForm />
+
+      <p className="auth-switch">
+        アカウントがない場合は、<Link href="/register">ユーザー登録</Link>へ進んでください。
+      </p>
     </main>
   );
 }

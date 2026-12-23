@@ -48,6 +48,15 @@ h1, h2, h3, p { margin: 0; }
 }
 
 .auth-shell .page-header { margin-bottom: 0; }
+.auth-switch { margin-top: 20px; color: var(--muted); font-size: 0.875rem; }
+.auth-switch a { color: var(--accent); }
+
+.user-menu { margin-bottom: 16px; }
+.user-menu-row { display: flex; min-height: 44px; align-items: center; justify-content: flex-end; gap: 12px; }
+.user-menu-status { color: var(--muted); font-size: 0.875rem; }
+.user-menu-name { min-width: 0; font-size: 0.9rem; font-weight: 600; overflow-wrap: anywhere; }
+.user-menu .button { flex-shrink: 0; text-decoration: none; }
+.user-menu .error-message { margin: 8px 0 0; }
 
 .page-header { margin-bottom: 24px; }
 .eyebrow { color: var(--accent); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.05em; }
