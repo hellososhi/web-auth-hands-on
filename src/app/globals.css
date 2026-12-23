@@ -41,6 +41,14 @@ h1, h2, h3, p { margin: 0; }
   padding: 48px 0 28px;
 }
 
+.auth-shell {
+  width: min(420px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 64px 0 28px;
+}
+
+.auth-shell .page-header { margin-bottom: 0; }
+
 .page-header { margin-bottom: 24px; }
 .eyebrow { color: var(--accent); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.05em; }
 
@@ -100,6 +108,7 @@ input::placeholder, textarea::placeholder { color: #75827b; }
 textarea { min-height: 160px; resize: vertical; }
 input:disabled, textarea:disabled { background: #f4f5f2; }
 .field-help { margin-top: 5px; margin-bottom: 20px; font-size: 0.75rem; }
+.form-field { margin-bottom: 20px; }
 .character-count { margin-bottom: 24px; text-align: right; }
 
 .button {

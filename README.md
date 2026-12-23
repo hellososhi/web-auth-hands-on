@@ -35,6 +35,7 @@ pnpm dev
 
 - メモの一覧・詳細取得・作成・編集・削除。
 - Next.jsの画面からHono RPCで呼び出す `/api/notes` API。
+- ログイン画面（`/login`）の見た目と入力欄。APIの呼び出しは含まない。
 - Hono側の入力検証。空のタイトル、文字数の超過、余分な入力項目を拒否する。
 - Prisma・SQLiteの接続、`Note` モデル、マイグレーション、初期データ。
 - Vitestと、一時DBを使うメモAPIのテスト例。
@@ -76,6 +77,8 @@ pnpm dev
 | `docs/README.md` | 教材の目次 |
 | `src/app/page.tsx` | 共有メモ画面 |
 | `src/components/notes-app.tsx` | フォーム、一覧、Hono RPCの呼び出し |
+| `src/app/login/page.tsx` | ログイン画面 |
+| `src/components/login-form.tsx` | ログインフォーム。API呼び出しは第3章の課題 |
 | `src/lib/api-client.ts` | Hono RPCクライアント |
 | `src/app/api/[[...route]]/route.ts` | Next.jsからHonoへの入り口 |
 | `src/server/app.ts` | Honoアプリを組み立てる関数と公開型 |
